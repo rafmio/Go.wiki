@@ -1,0 +1,10 @@
+[HTTP Methods](https://http.dev/methods)
+
+GET
+HEAD
+OPTIONS
+TRACE
+DELETE
+PUT
+PATCH
+CONNECT
